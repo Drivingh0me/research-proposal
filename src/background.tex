@@ -13,17 +13,25 @@ In order for OSCs to be deployed in practical roles, these obstacles of lifespan
 \subsection{Advantages of OSCs}
 A promising feature of OSCs is the ability for them to be manufactored efficiently on a roll to roll process.
 traditional silicon solar cells are not flexible and are highly brittle \textcolor{red}{SOURCE}.
-THis prevents applications in modern flexible machinery and also increases weight and material usage as silicon cells need to be protected and often placed on a rigid base material.
+This prevents applications in modern flexible machinery and also increases weight and material usage as silicon cells need to be protected and often placed on a rigid base material.
 Roll-to-roll manufacturing can cheaply produce large scales of OSC and panels on green, flexible, polymer or glass substrates.
 This can increase the rangle of applications for organic cells, such as in flexibale machines, and also increase the ability for the panels to be recycled.
 Silicon cells are often laminated which makes it challenging to extract silicon for rycycling, but organic materials can be recyled in OSCs \textcolor{red}{source}.
 
+Perovskite cells have arisen as another alternative to silicon cells, but perovskites use lead and other heavy metal as well as halogens.
+This means that perovskites are foten less green that the silicon cells that desire to be replaced.
+
 \subsection{Challenges with OSCs}
 Historically, OSCs have been plagued with low PCE.
+Production silicon cells are ussually X\% efficient with lab example exceeding X\% efficiency.
 The 10\% PCE mark was broken in \textcolor{red}{year} and 20\% PCE was recently broken in \textcolor{red}{year}.
+Although 20\% is promising, production cells are typically X\% less efficient that cells produced in the lab, meaning that further advancment in PCE is still necesssary for OSC to cpmete with silicon cells.
 A leading challenge in the development of practical OSCs is the lifespan of the cells.
+The lifespan of silicon cells often exceeds X years, while ligh lifespan OSCs struggle to exceed a X year lifespan.
 Lifespan is measured at T\textsubscript{80}, the time it takes for degredation of the eficiency has lead the product to only be 80\% the eficiency o the new product\autocite{duEfficientPolymerSolar2019}.
 There are multiple causes for the degradation of OSC mateials, including moisure, heat, and irradiateion\autocite{tetreaultAssessingIndividualMaterial2024}.
+Silicon cells are more robust, and are sealed in a polymer to preohibit moisture entrance.
+
 The synthesis for modern organic donnors and acceptors is often long, rigorous, and expensive.
 For example the Y6 donor is currently \$X per gram on sigma aldrich.
 Another difficulty is the ITO layer used in the manufacture of organic cells.
@@ -38,6 +46,18 @@ In a BHJ cell, the donor and acceptor are mixed to decrease the distance the exc
 This increases the PCE because organic materials exhibit low dialectric constants, which prohibits the exiton to travel far in the material.
 The donor and exceptor phase seperate and form a network of boundaries between each other.
 The donnor acceptor interface needs to be within aproximately 20nm of the photon absorbtion cite, because the exciton can not travel farther than this without prefering to recombine with he electron and not produce charge separation.
+A soution to the short maximum exciton distance, is to form both the donor and acceptor on a single polymer.
+Research has demontrated some success with these donnor-acceptor block co-polymers.
+Unfortunately, the trade of for simplified processing is lower PCE due to the challenges of designing excellent donors and acceptors in the constraint of a single polymer.
+Single Component Organic Solar Cells do have processing advantages, but thir limitations often outwiegh the benefits.
+While exciton dissociation is easier in D-A polyers, free charge extraction is more difficult.
+
+There are two primary ways to construct a BHJ device: normal and inverted.
+The inverted cells reverse the layers on the substrate and the polarity, and have some advantages.
+The ITO glass is a hight WF material compared the the conductor.
+However, in an inveted stucture, the metal anode can be made of a gigh WF metal, and is less liekely to oxidize during use.
+The inverted structure is able to reduce and nearly eliminate the top electrode degredation problem with normal construction.
+Becuase of this, inverted structure have been prescribed for future OSC development.
 
 \subsection{Stille coupling reaction}
 The stille coupling reaction is ubiquitous in the synthesis of materials for OSCs.
@@ -71,11 +91,13 @@ These are often poly thiophenes, produced from the stille coupoing reaction.
 Poly thiophenes have been used extensively as polymeric donors, including the simple plythiophenes such as P3HT to alternating plythiophene derivitives like PM6.
 Example plymeric organic donor materials are shown below in fugure X.
 The 2000 Nobel prize in chemisty was awarded to Alan J. Heeger, Alan G. Macdiarmid, and Hideki Shirakawa for the discover of conductive polymers, by doping polyacetylene.
-Although some have studied the use of polymeric materials as acceptors, these have found lower PCE systems, although recent advancements has shown PCS above 10\%.
+Some research on small molecule donors has shown advantages compared to their polymeric counterparts in purification ease, and reproducability, but trad-offs with difficult phase seperation with NFAs and often poor lifetimes have made small molecule donors less apealing. 
 
 \subsection{Non-fullerene acceptors}
 NFAs are a major advancement for recent OSCs.
-Previous acceptors were fullerenes or fullerene derivities, which were inefficient and more challenging to tune for energy levels by synthetic modification, and they often did not pack as well.
+Previous acceptors were fullerenes or fullerene derivities, which were often inefficient and more challenging to tune for energy levels by synthetic modification, and they often did not pack as well.
+Although recent fullerene acceptors have somewhat improved aefficiency, they do still lag behind NFAs.
+Although some have studied the use of polymeric materials as acceptors, these have found lower PCE systems, although recent advancements has shown PCS above 10\%.
 Non fullerene acceptors are generaly large conjugated molecules, such as derivitives of Napthalene diimide (NDI).
 Examples of NFAs can be seen in figure X.
 The Knovenagel reaction is already present in some stages of the synthesis of modern NFA, such as in the last step in the synthesis of Y6 in the first publication.
