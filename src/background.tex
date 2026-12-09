@@ -54,10 +54,10 @@ The donor-acceptor interface needs to be within approximately 20 nm of the photo
 The solvent used to deposit the materials forming the BHJ alters the formation of D-A boundries, and therefore alse affects PCE, which makes choosing green solvents challenging\autocite{liuSustainableOrganicSolar2025}.
 
 One of the main factors affecting PCE in BHJ cells is the open circuit voltage (V\textsubscript{OC}), which is the voltage where there exists a net zero current flow through the cell.
-The V\textsubscript{OC} is also correlated with the energy difference between the HOMO of the donor and the LUMO of the acceptor, called the donor-acceptor effective energy gap (E\textsubscript{DA}) and also the difference in the work function (WF) of the electrodes.\autocite{nielsenNonFullereneElectronAcceptors2015, rafiqueFundamentalsBulkHeterojunction2018}
-The short-circuit current density (J\textsubscript{SC}) is the maximum current the cell can produce in a unit area in short-circuit.\autocite{majhiCriticalReviewProgress2025}
-The fill factor (FF) describes how difficult it is to extract an electron or exciton.
-FF is calculated as the product of the voltage and current density at maximum power output (V\textsubscript{mpo} and J\textsubscript{mpo} respectively) divided by the product of V\textsubscript{OC} and J\textsubscript{SC}, and it is also the percentage of the area covered on the J-V curve as it approaches the theoretical maximum, graphically observed as a rectangle formed by the J\textsubscript{mpo} and V\textsubscript{mpo}.
+The V\textsubscript{OC} is correlated with the energy difference between the HOMO of the donor and the LUMO of the acceptor, called the donor-acceptor effective energy gap (E\textsubscript{DA}) and also the difference in the work function (WF) of the electrodes.\autocite{nielsenNonFullereneElectronAcceptors2015, rafiqueFundamentalsBulkHeterojunction2018}
+The short-circuit current density (J\textsubscript{SC}) is the maximum current the cell can produce in a unit area of cell while in short-circuit.\autocite{majhiCriticalReviewProgress2025}
+The fill factor (FF) describes how difficult it is to extract an exciton from the cell.
+FF is calculated as the product of the voltage and current density at maximum power output (V\textsubscript{mpo} and J\textsubscript{mpo} respectively) divided by the product of V\textsubscript{OC} and J\textsubscript{SC}, and it is also graphically observed as the percentage of the area the rectangle formed by the J\textsubscript{mpo} and V\textsubscript{mpo} coveres on the J-V curve as it approaches the theoretical maximum, a rectangle.
 
 \begin{equation}
     FF = \frac{V_{mpo} \times J_{mpo}}{V_{OC} \times J_{SC}}
@@ -72,8 +72,8 @@ Figure X shows an example J-V curve that can be experimentally found, and the va
 % Make the figure from rafiqueFundamentalsBulkHeterojunction2018.
 
 When designing a cell, there are multiple factors to optimize.
-The LUMO of the acceptor should be designed to match the work function of the cathode, and the HOMO of the donor should match the work function of the anode.\autocite{majhiCriticalReviewProgress2025}
-The cathode interfacial layer, working as an electron transport layer (ETL) should be engineered to set the LUMO of the CIM to level or slightly below the LUMO of the acceptor a dn the HOMO of the CIM should besignificantly lower than the donor material.\autocite{sunRecentAdvancesSolutionProcessable2025}
+The LUMO of the acceptor should be chosen to match the work function of the cathode, and the HOMO of the donor should match the work function of the anode.\autocite{majhiCriticalReviewProgress2025}
+The cathode interfacial material (CIM), working as an electron transport layer (ETL) in an inverted cell, should be engineered to set the LUMO of the CIM to level or slightly below the LUMO of the acceptor and the HOMO of the CIM should be significantly lower than the donor material.\autocite{sunRecentAdvancesSolutionProcessable2025}
 %-----------NEED SOURCES-------
 % Commonly is organic materials, the LUMO of the acceptor needs to be increased and the HOMO of the donor needs to be decreased.
 % A type II cell has the HOMO and LUMO of the donor higher than the respective HOMO and LUMO of the acceptor.
@@ -81,32 +81,30 @@ The cathode interfacial layer, working as an electron transport layer (ETL) shou
 % The effective band gap (HOMO\textsubscript{D} - LUMO\textsubscript{A}) should be maximized, and the optical band gap (the spectral absorbance range) of the two materials should be complementary to increase photon capture.
 %-------------------------------
 However, predicting HOMO/LUMO interactions from UV-Vis, CV, and ultraviolet photoelectron spectroscopy (UPS) is complex and often ignores the change in vacuum level shifts at interfaces.
-Measurements taken compared to an electron in vacuum may not acuretly describe the boundry condition of a BHJ system.\autocite{liMappingEnergyLevel2022}
+Measurements taken compared to an electron in vacuum may not acuretly describe the D-A boundry of a BHJ system.\autocite{liMappingEnergyLevel2022}
 
 There are two primary ways to construct a BHJ device: normal and inverted.
-The inverted cells reverse the layers on the substrate and the polarity, and have distinct advantages.
-\autocite{irfanBridgingEfficiencyStability2026}
-The ITO glass is a height WF material compared to the conductor.
-However, in an inverted sturcture, the metal anode can be made of a high WF metal, and is less likely to oxidize during use.
-The inverted structure is able to reduce and nearly eliminate the top electrode degradation problem with normal construction.\autocite{tegegneProgressStableOrganic2025}
+The inverted cells reverse the layers on the substrate as well as the polarity, and they have distinct advantages.\autocite{irfanBridgingEfficiencyStability2026}
+% The ITO glass is a heigh WF material compared to the conductor.
+% However, in an inverted sturcture, the metal anode can be made of a high WF metal, and is less likely to oxidize during use.
+The inverted structure is able to reduce and nearly eliminate the degredation of the top electrode, which is a problem that plagues the normal construction.\autocite{tegegneProgressStableOrganic2025}
 Because of this, inverted structures have been prescribed for future OSC development.
 
 \subsection{Stille coupling reaction}
-The Stille coupling reaction is ubiquitous in the synthesis of materials for OSCs. %source
-An alkylated tin moiety can be coupled to an aromatic halide, in the presence of a palladium catalyst, to form a C-C bond and conjugated pi system.%source
-This capability is powerful, as many NFAs and polymeric donor materials are highly conjugated.
-Commonly, polymeric or oligomeric conjugated thiophenes are used to build the acceptors and donors of the BHJ.
-Unfortunately, the materials used for Stille coupling can be expensive to acquire and synthesize.
-Not only can the starting materials be costly, but the Stille coupling requires the use of tin and other heavy metals, which are both dangerous and environmentally damaging.%source
-The yields of the Stille coupling often vary between X and X\%, and although the reaction is not excessively water sensitive, the reaction is usually performed in organic solvents. %don't forget to sub in the actual percents AND find a source for this page
+The Stille coupling reaction is ubiquitous in the synthesis of organic semiconductor materials.\autocite{carstenStillePolycondensationSynthesis2011}
+An alkylated tin moiety can be coupled to an aromatic halide, ussually in the presence of a palladium catalyst, to form a C-C bond and conjugated pi system.\autocite{stillePalladiumCatalyzedCrossCouplingReactions1986,cordovillaStilleReaction382015}
+This capability is powerful, as many NFAs and polymeric donor materials are highly conjugated, and may extensively use thiophene linkers.\autocite{yuanPolythiophenesElectronDonors2025,yanNonfullereneAcceptorsOrganic2018,nielsenNonFullereneElectronAcceptors2015}
+% Unfortunately, the materials used for Stille coupling can be expensive to acquire and synthesize.
+Unfortunately, the Stille coupling requires the use of heavy metals and is often performed in organic solvent, which is not prefered for green applications. \autocite{burkeGreenChemistryOrganic2013}
+% Although the Stille reaction is not excessively water sensitive, the reaction is usually performed in organic solvents. %don't forget to sub in the actual percents AND find a source for this page
 
 \subsection{Knoevenagel reaction}
-The Knoevenagel reaction is a specific aldol condensation where an electron-poor methylene (R-CH\textsubscript{2}-R) is coupled to a conjugated aldehyde, often forming an enone. %sources
-This reaction often has good yields in majority water solvents, and can exceed 90\% efficiency. %source
-The aqueous solvent and lack of heavy or rare metals make this reaction a green alternative to the Stille coupling.
-Aromatic and other conjugated aldehydes are easily synthesized by the Vilsmeier–Haack formylation reaction using dimethylformamide (DMF)  and phosphorus(V) oxychloride (POCl). % source
+The Knoevenagel reaction is a condensation where an electron-poor methylene (R-CH\textsubscript{2}-R) is coupled to an aldehyde, forming a C-C bond.\autocite{yeAdvancingSynthesisConjugated2026}
+This reaction often has good yields in majority water solvents, and can exceed 90\% efficiency.\autocite{ohSynthesisConjugatedPolymer2021}
+The aqueous solvent and lack of heavy or rare metals make this reaction a green alternative to the Stille coupling.\autocite{jiangElectronDeficientLinkersGiant2024}
+Aldehyde precursors for the Knoevenagel reaction are easily synthesized by the Vilsmeier–Haack or Casiraghi formylations, neither of which utilizes heavy metals.\autocite{jiaoVFormylBODIPYsVilsmeierHaackReaction2009,liuSynthesis4FormylEstrone2007,casiraghiSelectiveReactionsPhenols1980}
 Electron-poor methylenes are often either indolinones, alkyl nitriles, or simply alpha to a carbonyl. %source
-Multiple examples of proven aldehydes and methylenes are shown below in figure X.
+Multiple examples of aldehydes and methylenes are shown below in figure X.
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.2\textwidth, height=0.5\textheight, keepaspectratio]{assets/knovenagelRxn.png}
@@ -115,10 +113,10 @@ Multiple examples of proven aldehydes and methylenes are shown below in figure X
 The Knovenagel is already a critical reaction in the synthesis of materials for OSC.
 It is used in the synthesis of Y6 and the end-capping of polymeric materials.\autocite{yuanSingleJunctionOrganicSolar2019}
 Often the reaction is performed in chloroform and non-green solvents, despite the reaction's capability of working well in aqueous solvent systems. %source
-The Knoevenagel reaction has comparable yields to Stille coupling and both form C-C bonds, and have been proven reactions in organic synthesis of materials for OSCs. %source
+% The Knoevenagel reaction has comparable yields to Stille coupling and both form C-C bonds, and have been proven reactions in organic synthesis of materials for OSCs. %source
 A common problem is the underutilization of this reaction, and the use of dangerous solvents instead of green alternatives.
 % For example, the first synthesis of Y6 was performed in chloroform for the Knoevenagel reaction.\autocite{yuanSingleJunctionOrganicSolar2019}
-The proliferation of safe reactions in coupling has been previously well applied for all-polymer acceptor materials.
+% The proliferation of safe reactions in coupling has been previously applied for all-polymer acceptor materials.
 
 \subsection{Polymeric donors}
 Polymeric organic donor materials are often conductive or semi-conductive polymers.\autocite{yamanakaStrategicallyDesignedEasilySynthesized2025}
@@ -127,21 +125,21 @@ These materials are often polythiophenes, and can have sub-units that are themse
 Polythiophenes have been used extensively as polymeric donors, ranging from simple polythiophenes such as P3HT, to alternating polythiophene derivative block co-polymers like PM6\autocite{yamanakaStrategicallyDesignedEasilySynthesized2025}.
 Example polymeric organic donor materials are shown below in figure X.
 
-Some research on small molecule donors has shown advantages compared to their polymeric counterparts in purification ease and reproducibility, but trade-offs with difficult phase separation with NFAs and often poor lifetimes have made small molecule donors less appealing. %source
+% Some research on small molecule donors has shown advantages compared to their polymeric counterparts in purification ease and reproducibility, but trade-offs with difficult phase separation with NFAs and often poor lifetimes have made small molecule donors less appealing. %source
 
 \subsection{Non-fullerene acceptors}
 NFAs are a major advancement for recent OSCs.
 Previous acceptors were fullerenes or fullerene derivatives, which were challenging to tune for energy levels by synthetic modification, poor absorption in the solar spectrum, high cost, and instability\autocite{nielsenNonFullereneElectronAcceptors2015}.
 NFA have seen great success utilizing an A-D-A'-D-A structure, such as Y6.\autocite{duDevelopmentFullereneAcceptors2024}
-Examples of fullerene and non-fullerene acceptors are seen in figure X.
-
+% Examples of fullerene and non-fullerene acceptors are seen in figure X.
 % Although recent applications of fullerene acceptors have somewhat improved efficiency over classic examples, they do still lag behind NFAs.%source
 Some researchers have studied the use of polymeric materials as acceptors, but these materials have shown lower PCE in systems, although recent advancements has demonstrated PCEs above 10\%\autocite{kramdiBladeCoatedAllPolymerOrganic2025}.
 NFAs are generally large, conjugated molecules, such as derivatives of Naphthalene diimide (NDI)\autocite{nielsenNonFullereneElectronAcceptors2015}.
+Alternatives for more green and cheaper synthesis are desired as current, modern materials are difficult to obtain and forbid commercialization.
 Examples of fullerene and non-fullerene acceptors are seen in figure X.
 
-The synthesis of Y6 is 4 steps, starting with a Stille coupling reaction\autocite{yuanSingleJunctionOrganicSolar2019}.
-Alternatives for more green and cheaper synthesis are desired as current, modern materials are difficult to obtain and forbid commercialization.
+% The synthesis of Y6 is 4 steps, starting with a Stille coupling reaction\autocite{yuanSingleJunctionOrganicSolar2019}.
+% Alternatives for more green and cheaper synthesis are desired as current, modern materials are difficult to obtain and forbid commercialization.
 
 % \item Organic photovoltaics (OPV).
 % \item The V\textsubscript{OC} is the open circuit voltage (chellenging PM6, Xu).
